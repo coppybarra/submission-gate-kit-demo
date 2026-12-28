@@ -1,0 +1,15 @@
+# Optional starter config (astral-sh/ruff 0.17.8, MIT).
+# Copy into a project only when that project opts in; the demo and the
+# Full kit both work without it.
+line-length = 88
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "B", "UP", "RUF", "S"]  # S = security checks
+ignore = ["S101"]  # assert is fine in tests
+
+[lint.per-file-ignores]
+# demo_check.py (and the Full kit's gate.py) run ruff as a subprocess
+# by design, with a fixed argument list and no shell.
+"demo_check.py" = ["S603"]
+"gate.py" = ["S603"]
