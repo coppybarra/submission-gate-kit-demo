@@ -147,6 +147,14 @@ is not enough, and a folder scan does not clean Git history.
 - If a real secret is ever flagged, rotate/revoke it. Deleting it from
   the current files does not remove it from Git history.
 
+## Need a customized check?
+
+Need a customized Python submission check? I offer linting, secret
+scanning, and pre-submission validation services on
+[Fiverr](https://www.fiverr.com/leesanghyen/run-a-lint-and-secret-scan-gate-on-your-python-project-before-you-submit?utm_source=github&utm_medium=readme&utm_campaign=submission-gate).
+The gate is read-only: your code is never modified during the check, and
+findings are reported with file and line references and secrets redacted.
+
 ## License
 
 This demo repository is released under the [MIT License](LICENSE), so
